@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 472 472">
+  <title>SuperOverlay</title>
+  <defs>
+    <linearGradient id="blue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop stop-color="#01062C"/>
+      <stop offset="1" stop-color="#0031A7"/>
+    </linearGradient>
+  </defs>
+  <rect id="background" width="472" height="472" rx="70" fill="url(#blue)"/>
+  <g fill="#EAF7FF">
+    <path id="letter-s" d="M344 101H166C117 101 77 140 77 188S117 274 166 274H304C319 274 331 286 331 301S319 328 304 328H89V387H308C357 387 396 348 396 301S357 214 308 214H169C154 214 142 202 142 187S154 160 169 160H344Z"/>
+    <path id="corner" d="M333 62H403V130H383V82H333Z"/>
+  </g>
+</svg>
