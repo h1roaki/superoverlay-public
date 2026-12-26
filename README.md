@@ -1,16 +1,8 @@
-# SuperOverlay
-
-A fast and pretty desktop overlay for SteamVR.
+[![SuperOverlay, a fast and pretty desktop overlay](banner.png)](https://superoverlay.com)
 
 [Download](https://github.com/h1roaki/superoverlay-public/releases/latest) ·
 [Discord](https://discord.gg/HFCf5JJMcf) ·
 [Report a bug or request a feature](https://github.com/h1roaki/superoverlay-public/issues)
-
-## Requirements
-
-- 64-bit Windows 10 (version 2004 or newer) or Windows 11
-- SteamVR
-- A graphics card that supports Vulkan 1.3
 
 ## Install
 
